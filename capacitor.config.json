@@ -1,0 +1,11 @@
+{
+  "appId": "com.pocketledger.app",
+  "appName": "PocketLedger",
+  "webDir": "www",
+  "backgroundColor": "#0f172a",
+  "android": {
+    "backgroundColor": "#0f172a",
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  }
+}
