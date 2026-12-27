@@ -1,0 +1,16 @@
+{
+  "name": "pocketledger",
+  "version": "1.0.0",
+  "description": "Offline daily expense and budget tracker Android app built with Capacitor 8",
+  "private": true,
+  "scripts": {
+    "sync": "mkdir -p www && cp index.html www/index.html && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/core": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  }
+}
